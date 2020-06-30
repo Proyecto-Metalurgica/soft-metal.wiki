@@ -8,4 +8,4 @@ Scrums diarios(2 veces a la semana): Miercoles 01/07/2020, 08/07/2020 18hs a 19h
 
 # Milestone (Sprint N° 2)
 
-En este Sprint se predende resolver las siguientes Issues: _Issue #10_
+En este Sprint se predende resolver las siguientes Issues: _Issue [#10](../issues/10)_
