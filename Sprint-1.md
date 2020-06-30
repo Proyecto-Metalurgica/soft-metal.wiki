@@ -13,3 +13,5 @@ Scrums diarios(2 veces a la semana): martes 09/06/2020, 16/06/2020 18hs a 19hs
 En este Sprint se predende resolver las siguientes Issues:
 Issue #1
 
+[#1](../issues/1)
+
