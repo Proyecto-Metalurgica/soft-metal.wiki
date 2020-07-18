@@ -2,7 +2,7 @@
 
 Inicio del sprint: 30/06/2020
 
-Fin del sprint: 11/07/2020
+Fin del sprint: 18/07/2020
 
 Scrums diarios(2 veces a la semana): Miercoles 01/07/2020, 08/07/2020 18hs a 19hs Viernes 03/07/2020, 10/07/2020 18hs a 20hs
 
