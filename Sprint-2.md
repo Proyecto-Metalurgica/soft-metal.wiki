@@ -41,14 +41,25 @@ No pudimos avanzar, estábamos resolviendo un trabajo evaluativo de Redes. Falta
 
 **#Reunión día Jueves 16/07/2020**
 ¿Que hicimos hasta el momento?:
+
 Retomamos las actividades planteadas para este spring. Definimos que este Spring va a durar 3 semanas.
 
 ¿Que planeamos hacer en los próximos días?:
+
 Cambiar versión actual de apache Isis por 1.7 ya que se dificulto la búsqueda de información para la version que teniamos inicialmente.
 Terminar las Issue 10 Dar de alta, baja (borrado lógico), modificación, búsqueda de un cliente.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 Por ahora no.
+
+**#Reunión día Sabado 18/07/2020**
+¿Que hicimos hasta el momento?:
+ABM cliente. Persona Fisica
+
+¿Que planeamos hacer en los próximos días?:
+Terminar el Spring 2. Organizar mejor los horarios de los encuentros
+
+¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 
 
 Revisión
