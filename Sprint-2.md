@@ -35,22 +35,21 @@ Esperar a la próxima reunión y organizarnos.
 No pudimos avanzar, estábamos resolviendo un trabajo evaluativo de Redes. Falta de tiempo.
 
 **#Reunión día Miércoles 08/07/2020**
-¿Que hicimos hasta el momento?:
-
-
-¿Que planeamos hacer en los próximos días?:
-
-
-¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
-.
 
 **#Reunión día Viernes 10/07/2020**
-¿Que hicimos hasta el momento?:
+ Decidimos tomarnos un receso hasta el jueves 16/07/2020.
 
+**#Reunión día Jueves 16/07/2020**
+¿Que hicimos hasta el momento?:
+Retomamos las actividades planteadas para este spring. Definimos que este Spring va a durar 3 semanas.
 
 ¿Que planeamos hacer en los próximos días?:
+Cambiar versión actual de apache Isis por 1.7 ya que se dificulto la búsqueda de información para la version que teniamos inicialmente.
+Terminar las Issue 10 Dar de alta, baja (borrado lógico), modificación, búsqueda de un cliente.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+Por ahora no.
+
 
 Revisión
 
