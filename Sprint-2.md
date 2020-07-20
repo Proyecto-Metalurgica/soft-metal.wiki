@@ -54,7 +54,7 @@ Por ahora no.
 
 **#Reunión día Sabado 18/07/2020**
 ¿Que hicimos hasta el momento?:
-ABM cliente. Persona Fisica
+ABM cliente.
 
 ¿Que planeamos hacer en los próximos días?:
 Terminar el Spring 2. Organizar mejor los horarios de los encuentros
@@ -63,6 +63,7 @@ Terminar el Spring 2. Organizar mejor los horarios de los encuentros
 
 
 Revisión
-
+Falta terminar el ABM de clientes. nos da un error.
 
 Retrospectiva
+La issue#10 nos llevo mas tiempo del que planificamos. Vamos a terminarla en el próximo sprint.
