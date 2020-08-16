@@ -50,17 +50,21 @@ Por ahora no.
 **#Reunión día Martes 04/08/2020**
 
 ¿Que hicimos hasta el momento?:
-
+Decidimos implementar una interfaz tipo de documento ya que estuvimos investigando y encontramos esta ley que habla que a partir del año 2017 solo rige tipo dni para todas las personas físicas.
+https://www.colescba.org.ar/portal/novedades/noticias/1528-el-dni-digital-ya-es-el-unico-documento-valido.html
 
 
 ¿Que planeamos hacer en los próximos días?:
-
+Terminar el ABM de CLIENTES.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 
-
+Al grabar el tipo de dato "Integer" en DNI y Telefono, se crea un error en la base de datos y no compila el proyecto. Issue#11
 
 Revisión
-
+Completamos las issues establecidas en este sprint. Decidimos que la clase Cliente abarque personas físicas como jurídicas. Tal vez debamos agregar un dia mas en el los sprint diarios o reunirmos una hora mas.
 
 Retrospectiva
+
+Se cumplieron los scrum diarios.
+Vamos a tener que resolver 2 issues en el próximo sprint para avanzar un poco mas rápido con el proyecto. 
