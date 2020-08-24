@@ -12,6 +12,7 @@ Fin del sprint: Viernes 04/09/2020
 
 Milestone (Sprint N° 5)
 En este Sprint se predende resolver las siguientes Issues: Issue#12 y Issue#5 
+
 Layout del proyecto y generar planilla para la generación de un presupuesto.
 
 **Scrums diarios Martes y Jueves**
