@@ -1,1 +1,54 @@
-Sprint 5
+Reunión de planificación para el DÍA: Lunes 24/08/2020
+
+Inicio del sprint: Lunes 24/08/2020
+
+Fin del sprint: Viernes 04/09/2020
+
+> > Scrums diarios(2 veces a la semana): 
+> PRIMER SEMANA Martes 25/09/2020 19hs a 21hs, Jueves 27/09/2020 de 19 a 21hs.
+> SEGUNDA SEMANA Martes 01/09/2020 de 19 a 21hs, Jueves 03/09/2020 de 19 a 21hs.
+
+Milestone (Sprint N° 5)
+En este Sprint se predende resolver las siguientes Issues: Issue#12 y Issue#5 
+Layout del proyecto y generar planilla para la generación de un presupuesto.
+
+**Scrums diarios Martes y Jueves**
+
+#Reunión día Martes 25/08/2020
+*  ¿Que hicimos hasta el momento?:
+
+ * ¿Que planeamos hacer en los próximos días?: 
+
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
+
+
+#Reunión día Jueves 27/08/2020
+
+* ¿Que hicimos hasta el momento?: 
+
+
+* ¿Que planeamos hacer en los próximos días?: 
+
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: Ninguno
+
+
+
+#Reunión día Martes 01/09/2020
+
+* ¿Que hicimos hasta el momento?: 
+
+* ¿Que planeamos hacer en los próximos días?: 
+
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
+
+#Reunión día Jueves 03/09/2020
+
+* ¿Que hicimos hasta el momento?:
+
+* ¿Que planeamos hacer en los próximos días?:
+
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+
+Revisión
+
+Retrospectiva
