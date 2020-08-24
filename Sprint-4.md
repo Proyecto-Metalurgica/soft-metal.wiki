@@ -28,25 +28,25 @@ Se agregaron los atributos tipo, medida, unidad y precio a la clase material.
 
 * ¿Que planeamos hacer en los próximos días?: 
 Probar la búsqueda por nombre y modificación de datos.
-* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: No.
 
 
 
 #Reunión día Martes 18/08/2020
 
-* ¿Que hicimos hasta el momento?: 
+* ¿Que hicimos hasta el momento?: Se comenzo a trabajar en la organizacion de paquetes y nombres.
 
-* ¿Que planeamos hacer en los próximos días?: 
+* ¿Que planeamos hacer en los próximos días?: Terminar la organizacion de paquetes y nombres.
 
-* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: No.
 
 #Reunión día Jueves 20/08/2020
 
-* ¿Que hicimos hasta el momento?:
+* ¿Que hicimos hasta el momento?: Terminamos la organizacion de paquetes y nombres.
 
-* ¿Que planeamos hacer en los próximos días?:
+* ¿Que planeamos hacer en los próximos días?: Arrancar el sprint 5.
 
-* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: No.
 
 Revisión
 
