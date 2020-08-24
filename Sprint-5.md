@@ -5,7 +5,9 @@ Inicio del sprint: Lunes 24/08/2020
 Fin del sprint: Viernes 04/09/2020
 
 > > Scrums diarios(2 veces a la semana): 
+
 > PRIMER SEMANA Martes 25/09/2020 19hs a 21hs, Jueves 27/09/2020 de 19 a 21hs.
+
 > SEGUNDA SEMANA Martes 01/09/2020 de 19 a 21hs, Jueves 03/09/2020 de 19 a 21hs.
 
 Milestone (Sprint N° 5)
