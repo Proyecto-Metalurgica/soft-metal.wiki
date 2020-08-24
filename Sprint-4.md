@@ -50,4 +50,8 @@ Probar la búsqueda por nombre y modificación de datos.
 
 Revisión
 
+Terminamos lo propuesto y aunque no agregamos una segunda issue, aprovechamos el tiempo para organizar los paquetes y nombres de clases de la clase cliente y material.
+
 Retrospectiva
+
+Se nos hizo muchisimo mas rapido implementar la clase material al tener un mejor entendimiento del framework y sus funcionalidades.
