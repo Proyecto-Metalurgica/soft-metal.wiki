@@ -31,8 +31,11 @@ Por ahora no.
 
 * ¿Que hicimos hasta el momento?: 
 
+Se realizo el cambio la referencia en ClienteMenu y MaterialMenu en los layouts.
 
 * ¿Que planeamos hacer en los próximos días?: 
+
+Seguir mejorando el menu.
 
 * ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: Ninguno
 
