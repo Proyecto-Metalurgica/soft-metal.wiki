@@ -70,4 +70,4 @@ No
 
 Revisión
 
-Retrospectiva
+Retrospectiva: Tener en cuenta para los próximos commits la convención --> "Issue #12: Se realizo tal cosa.."
