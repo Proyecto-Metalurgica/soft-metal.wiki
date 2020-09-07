@@ -45,17 +45,28 @@ Seguir mejorando el menu.
 
 * ¿Que hicimos hasta el momento?: 
 
+Cambio de referencias en ClienteMenu y MaterialMenu en los layouts
+
 * ¿Que planeamos hacer en los próximos días?: 
 
+Renombrar la aplicación de Simple App a SoftMetal. Investigar como hacer el formulario de presupuesto.
+
 * ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
+
+Por ahora no.
 
 #Reunión día Jueves 03/09/2020
 
 * ¿Que hicimos hasta el momento?:
 
+Se mejoro layout de clase material y cliente.
+
 * ¿Que planeamos hacer en los próximos días?:
 
+Empezar a construir el presupuesto para el próximo sprint.
+
 * ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+No
 
 Revisión
 
