@@ -63,11 +63,12 @@ Se mejoro layout de clase material y cliente.
 
 * ¿Que planeamos hacer en los próximos días?:
 
-Empezar a construir el presupuesto para el próximo sprint.
+Empezar a construir el formulario de presupuesto para el próximo sprint.
 
 * ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 No
 
-Revisión
 
-Retrospectiva: Tener en cuenta para los próximos commits la convención --> "Issue #12: Se realizo tal cosa.."
+Retrospectiva:
+Nos comprometimos a terminar este sprint y nos fue bien con los tiempos. Hay una buena y fluida comunicación en el equipo.
+Tener en cuenta para los próximos commits la convención --> "Issue #12: Se realizo tal cosa.."
