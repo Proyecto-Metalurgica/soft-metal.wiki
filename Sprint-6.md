@@ -20,19 +20,24 @@ _Scrums diarios Martes y Jueves_
 
 ¿Que hicimos hasta el momento?: 
 
-¿Que planeamos hacer en los próximos días?: 
+Creamos la clase presupuesto.java con los atributos correspondientes.
 
-¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
+¿Que planeamos hacer en los próximos días?: 
+Crear el layout de presupuesto.
+
+¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: No
 
 #Reunión día Jueves 10/09/2020
 
 ¿Que hicimos hasta el momento?:
-
+Creamos presupuesto.layout 
 
 ¿Que planeamos hacer en los próximos días?:
 
+Incorporar la clase presupuesto a el menú y relacionarlo con cliente.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+Por ahora no.
 
 #Reunión día Martes 15/09/2020
 
