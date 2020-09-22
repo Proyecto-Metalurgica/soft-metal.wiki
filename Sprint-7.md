@@ -24,7 +24,8 @@ _Scrums diarios Martes y Jueves_
 ¿Que planeamos hacer en los próximos días?: 
 
 
-¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: No
+¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
+
 
 #Reunión día Jueves 24/09/2020
 
