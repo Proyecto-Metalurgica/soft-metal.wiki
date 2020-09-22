@@ -42,24 +42,24 @@ Por ahora no.
 #Reunión día Martes 15/09/2020
 
 ¿Que hicimos hasta el momento?:
-
+Planificar especificaciones sobre clase Presupuesto y Material
 
 ¿Que planeamos hacer en los próximos días?:
-
+Armar graficos UML detallando lo que conversamos.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
-
+No.
 
 #Reunión día Jueves 18/09/2020
 
 ¿Que hicimos hasta el momento?:
-
+Armar un diagrama UML detallando especificaciones sobre Presupuesto y Material, se planifico en la Issue #13 renombrarlo a Producto.
 
 ¿Que planeamos hacer en los próximos días?:
-
+Planificar el próximo Sprint.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
-
+No.
 
 **Revisión**
 
