@@ -34,6 +34,7 @@ Por ahora no.
 ¿Que hicimos hasta el momento?:
 
 Investigamos como realizar la relación entre producto y presupuesto. Ya que en la clase presupuesto se ven relacionadas otras clases.
+Se refactorizo el paquete material a producto de Issue #13.
 
 ¿Que planeamos hacer en los próximos días?:
 
