@@ -18,11 +18,11 @@ _Scrums diarios Martes y Jueves_
 
 #Reunión día Martes 22/09/2020
 
-¿Que hicimos hasta el momento?: 
+¿Qué hicimos hasta el momento?: 
 
 Nos organizamos para empezar este Sprint. 
 
-¿Que planeamos hacer en los próximos días?: 
+¿Qué planeamos hacer en los próximos días?: 
 
 Renombrar la clase material por producto.
 
@@ -31,12 +31,12 @@ Por ahora no.
 
 #Reunión día Jueves 24/09/2020
 
-¿Que hicimos hasta el momento?:
+¿Qué hicimos hasta el momento?:
 
 Investigamos como realizar la relación entre producto y presupuesto. Ya que en la clase presupuesto se ven relacionadas otras clases.
 Se refactorizo el paquete material a producto de Issue #13.
 
-¿Que planeamos hacer en los próximos días?:
+¿Qué planeamos hacer en los próximos días?:
 
 Relacionar las clases producto y cliente con presupuesto.
 
@@ -46,21 +46,23 @@ Caro tuvo un examen final esta semana y tuvimos que avanzar en el trabajo de otr
 
 #Reunión día Martes 29/09/2020
 
-¿Que hicimos hasta el momento?:
+¿Qué hicimos hasta el momento?:
 
+Se renombro la clase material a Producto, se cambio dentro de esta clase el atributo ítem por nombre. 
 
-¿Que planeamos hacer en los próximos días?:
-
+¿Qué planeamos hacer en los próximos días?:
+Agregar estos cambios al Menú.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
-
+Por ahora no.
 
 #Reunión día Jueves 1/10/2020
 
-¿Que hicimos hasta el momento?:
+¿Qué hicimos hasta el momento?:
+Se agregaron las clases Item, ItemMenú e ItemLayout
 
-
-¿Que planeamos hacer en los próximos días?:
+¿Qué planeamos hacer en los próximos días?:
+Renombrar dentro de la clase Producto el atributo item por producto.
 
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
