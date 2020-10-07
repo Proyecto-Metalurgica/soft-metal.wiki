@@ -10,7 +10,7 @@ PRIMER SEMANA Martes 06/10/2020 19hs a 21hs, Jueves 08/10/2020 de 19 a 21hs.
 
 SEGUNDA SEMANA Martes 13/10/2020 de 19 a 21hs, Jueves 15/10/2020 de 19 a 21hs.
 
-Milestone (Sprint N° 7) En este Sprint se pretenden resolver las siguientes Issues: Issue#13 y Issue#14
+Milestone (Sprint N° 8) En este Sprint se pretenden resolver las siguientes Issues: 
 
 **Integrar la planilla de Presupuesto con productos. **
 
