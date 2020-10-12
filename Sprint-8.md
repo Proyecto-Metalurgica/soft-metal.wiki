@@ -10,9 +10,9 @@ PRIMER SEMANA Martes 06/10/2020 19hs a 21hs, Jueves 08/10/2020 de 19 a 21hs.
 
 SEGUNDA SEMANA Martes 13/10/2020 de 19 a 21hs, Jueves 15/10/2020 de 19 a 21hs.
 
-Milestone (Sprint N° 8) En este Sprint se pretenden resolver las siguientes Issues: 
+Milestone (Sprint N° 8) En este Sprint se pretenden resolver las siguientes Issues: #15
 
-**Integrar la planilla de Presupuesto con productos. **
+**Relacionar clase producto con Item (linea de presupuesto) **
 
 Scrums diarios Martes y Jueves
 
@@ -20,27 +20,31 @@ Scrums diarios Martes y Jueves
 
 ¿Qué hicimos hasta el momento?:
 
-Nos organizamos para empezar este Sprint.
+Creamos las clases Item y ahora tenemos que relacionarla con Producto
+
 
 ¿Qué planeamos hacer en los próximos días?:
 
+Realizar la relacion 1 a n bidireccional entre Producto e Item.
 
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
-
+ Por ahora no.
 
 #Reunión día Jueves 08/10/2020
 
 ¿Qué hicimos hasta el momento?:
 
-
+Seguimos haciendo la relacion Producto-Item
 
 ¿Qué planeamos hacer en los próximos días?:
-
+ 
+Que quede funcionando así poder relacionarlas a la clase Presupuesto
 
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 
+Por ahora no.
 
 #Reunión día Martes 13/10/2020
 
