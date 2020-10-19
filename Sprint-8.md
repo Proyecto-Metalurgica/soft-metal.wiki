@@ -50,21 +50,30 @@ Por ahora no.
 
 ¿Qué hicimos hasta el momento?:
 
+Se pudo resolver la relación entre Producto e item usando la función autocompletar.
 
 
-¿Qué planeamos hacer en los próximos días?: Agregar estos cambios al Menú.
+¿Qué planeamos hacer en los próximos días?: 
 
+Mejorar el layout de producto e Item.
+ 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
+Por ahora no.
 
 #Reunión día Jueves 15/10/2020
 
 ¿Qué hicimos hasta el momento?: 
+Investigando las relaciones con presupuesto.
 
 ¿Qué planeamos hacer en los próximos días?: 
-
+Incorporar linea de producto(item) al presupuesto.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 
+Si, a Caro no le funciona el cargador de su notebook y tuvo que conseguir otra para seguir trabajando. Lo bueno es que lo que venimos trabajando esta en repos de Github.
+
 Revisión
+Se trabajo bien , salvo por estos inconvenientes.
 
 Retrospectiva:
+Para el próximo sprint vamos a resolver 2 issues ahora que ya sabemos como trabajar con las relaciones.
