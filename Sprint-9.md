@@ -10,9 +10,10 @@ PRIMER SEMANA Martes 20/10/2020 19hs a 21hs, Jueves 22/10/2020 de 19 a 21hs.
 
 SEGUNDA SEMANA Martes 27/10/2020 de 19 a 21hs, Jueves 29/10/2020 de 19 a 21hs.
 
-**Milestone (Sprint N° 8) En este Sprint se pretenden resolver las siguientes Issues: #14 #6**
+**Milestone (Sprint N° 8) En este Sprint se pretenden resolver las siguientes Issues: #14 #6 #7**
 
-Integración de presupuesto con producto.
+Terminar de componer la clase Presupuesto con Item (linea de presupuesto) y Cliente.
+Comenzar a desarrollar la clase orden de trabajo.
 
 **Scrums diarios Martes y Jueves**
 
@@ -20,25 +21,29 @@ Integración de presupuesto con producto.
 
 ¿Qué hicimos hasta el momento?:
 
+Actualizamos el diagrama de clases con lo referido a Item y producto. Se verificaron dichas relaciones y también con la clase presupuesto.
 
 
 ¿Qué planeamos hacer en los próximos días?:
 
+Dejar funcional la clase presupuesto.
 
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: Por ahora no.
 
 #Reunión día Jueves 22/10/2020
 
-¿Qué hicimos hasta el momento?:
+_¿Qué hicimos hasta el momento?:_
 
+Se hicieron las modificaciones correspondientes para que quede funcional la relacion entre producto e item.
 
-¿Qué planeamos hacer en los próximos días?:
+_¿Qué planeamos hacer en los próximos días?:_
 
+Terminar con presupuesto y empezar la orden de trabajo.
 
-¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+_¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:_
 
-
+Por ahora no, solo nos atrasamos un poco por cuestiones de tiempo relacionados a problemas de salud.
 
 #Reunión día Martes 27/10/2020
 
