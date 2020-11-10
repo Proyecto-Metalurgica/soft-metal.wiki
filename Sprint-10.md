@@ -29,7 +29,7 @@ Se suspende reunion estamos trabajando en trabajo final de Marketing. Vamos a re
 
 ¿Qué hicimos hasta el momento?:
 
-Se hicieron  modificaciones en las clases que se relacionan con la clase presupuesto para que queden prolijas.
+Se hicieron  modificaciones en las clases que se relacionan con la clase presupuesto.
 
 ¿Qué planeamos hacer en los próximos días?:
 
