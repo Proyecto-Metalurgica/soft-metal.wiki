@@ -17,7 +17,7 @@ Layout del proyecto y generar planilla para la generación de un presupuesto.
 
 **Scrums diarios Martes y Jueves**
 
-#Reunión día Martes 25/08/2020
+**#Reunión día Martes 25/08/2020**
 *  ¿Que hicimos hasta el momento?:
 Estamos investigando como modificar el layout del proyecto.
 
