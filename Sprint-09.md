@@ -10,7 +10,7 @@ PRIMER SEMANA Martes 20/10/2020 19hs a 21hs, Jueves 22/10/2020 de 19 a 21hs.
 
 SEGUNDA SEMANA Martes 27/10/2020 de 19 a 21hs, Jueves 29/10/2020 de 19 a 21hs.
 
-**Milestone (Sprint N° 9) En este Sprint se pretenden resolver las siguientes Issues: #14 #6 #7**
+**Milestone (Sprint N° 9) En este Sprint se pretenden resolver las siguientes Issues: ## #14 #6 #7**
 
 Terminar de componer la clase Presupuesto con Item (linea de presupuesto) y Cliente.
 Comenzar a desarrollar la clase orden de trabajo.
@@ -31,7 +31,7 @@ Dejar funcional la clase presupuesto.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: Por ahora no.
 
-#Reunión día Jueves 22/10/2020
+**#Reunión día Jueves 22/10/2020**
 
 _¿Qué hicimos hasta el momento?:_
 
@@ -45,7 +45,7 @@ _¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas
 
 Por ahora no, solo nos atrasamos un poco por cuestiones de tiempo relacionados a problemas de salud.
 
-#Reunión día Martes 27/10/2020
+**#Reunión día Martes 27/10/2020**
 
 ¿Qué hicimos hasta el momento?:
 
@@ -58,7 +58,8 @@ Comenzar con la clase orden de trabajo
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 
 Nos falto tiempo para dedicarle al proyecto.
-#Reunión día Jueves 29/10/2020
+
+**#Reunión día Jueves 29/10/2020**
 
 ¿Qué hicimos hasta el momento?:
 
