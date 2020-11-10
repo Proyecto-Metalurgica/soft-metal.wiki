@@ -31,7 +31,7 @@ Realizar la relacion 1 a n bidireccional entre Producto e Item.
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
  Por ahora no.
 
-#Reunión día Jueves 08/10/2020
+**#Reunión día Jueves 08/10/2020**
 
 ¿Qué hicimos hasta el momento?:
 
@@ -46,7 +46,7 @@ Que quede funcionando así poder relacionarlas a la clase Presupuesto
 
 Por ahora no.
 
-#Reunión día Martes 13/10/2020
+**#Reunión día Martes 13/10/2020**
 
 ¿Qué hicimos hasta el momento?:
 
@@ -60,7 +60,7 @@ Mejorar el layout de producto e Item.
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
 Por ahora no.
 
-#Reunión día Jueves 15/10/2020
+**#Reunión día Jueves 15/10/2020**
 
 ¿Qué hicimos hasta el momento?: 
 Investigando las relaciones con presupuesto.
