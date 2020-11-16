@@ -10,7 +10,7 @@ PRIMER SEMANA Martes 03/11/2020 19hs a 21hs, Jueves 05/11/2020 de 19 a 21hs.
 
 SEGUNDA SEMANA Martes 10/11/2020 de 19 a 21hs, Jueves 12/11/2020 de 19 a 21hs.
 
-**Milestone (Sprint N° 10) En este Sprint se pretenden resolver las siguientes Issues:#16 #7**
+# **Milestone (Sprint N° 10) En este Sprint se pretenden resolver las siguientes Issues:#16 #7**
 
 Comenzar a desarrollar la clase orden de trabajo que nos quedo pendiente del sprint anterior. Y crear la clase orden de compra.
 
