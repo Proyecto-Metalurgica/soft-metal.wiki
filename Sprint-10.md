@@ -54,18 +54,21 @@ Optimizar la vista de la clase Orden de trabajo.
 
 Por el momento no, ahora ya terminamos de cursar las demás materias vamos a tener mas disponibilidad horaria.
 
-**#Reunión día Martes 10/11/2020**
+**#Reunión día Jueves 12/11/2020**
 
 **¿Qué hicimos hasta el momento?:**
-
-Realizamos la clase Orden de trabajo. También estuvimos investigando en paralelo como realizar reportes con JasperStudio esto corresponde a la issue#18 que no esta contemplada en este sprint pero queremos adelantar un poco.
+La clase orden de trabajo.
 
 **¿Qué planeamos hacer en los próximos días?:**
 
-Optimizar la vista de la clase Orden de trabajo.
+Crear la clase Orden de compra.
 
 **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 
-Por el momento no, ahora ya terminamos de cursar las demás materias vamos a tener mas disponibilidad horaria.
+Por el momento no.
+
+Revisión: 
+
+Retrospectiva:
 
  
