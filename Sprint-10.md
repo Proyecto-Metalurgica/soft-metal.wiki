@@ -26,15 +26,15 @@ Se suspende reunion estamos trabajando en trabajo final de Marketing. Vamos a re
 
 **#Reunión día Viernes 06/11/2020**
 
-¿Qué hicimos hasta el momento?:
+**¿Qué hicimos hasta el momento?:**
 
 Se hicieron  modificaciones en las clases que se relacionan con la clase presupuesto.
 
-¿Qué planeamos hacer en los próximos días?:
+**¿Qué planeamos hacer en los próximos días?:**
 
  Empezar con la clase orden de trabajo.
 
-¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+**¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 
 Un poco por cuestiones académicas de otras materias de la carrera.
  
