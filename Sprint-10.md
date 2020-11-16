@@ -1,4 +1,4 @@
-**Reunión de planificación para el DÍA: Lunes 02/11/2020**
+## Reunión de planificación para el DÍA: Lunes 02/11/2020
 
 Inicio del sprint: Martes 03/11/2020
 
@@ -15,8 +15,6 @@ SEGUNDA SEMANA Martes 10/11/2020 de 19 a 21hs, Jueves 12/11/2020 de 19 a 21hs.
 
 Comenzar a desarrollar la clase orden de trabajo que nos quedo pendiente del sprint anterior. Y crear la clase orden de compra.
 
-
-Scrums diarios Martes y Jueves
 
 **#Reunión día Martes 03/11/2020**
 
