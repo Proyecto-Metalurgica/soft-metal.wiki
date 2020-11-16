@@ -10,7 +10,8 @@ PRIMER SEMANA Martes 20/10/2020 19hs a 21hs, Jueves 22/10/2020 de 19 a 21hs.
 
 SEGUNDA SEMANA Martes 27/10/2020 de 19 a 21hs, Jueves 29/10/2020 de 19 a 21hs.
 
-**Milestone (Sprint N° 9) En este Sprint se pretenden resolver las siguientes Issues: ## #14 #6 #7**
+# Milestone (Sprint N° 9) 
+## En este Sprint se pretenden resolver las siguientes Issues: #14 #6 #7
 
 Terminar de componer la clase Presupuesto con Item (linea de presupuesto) y Cliente.
 Comenzar a desarrollar la clase orden de trabajo.
@@ -63,10 +64,16 @@ Nos falto tiempo para dedicarle al proyecto.
 
 ¿Qué hicimos hasta el momento?:
 
+Estamos trabajando sobre la clase orden de trabajo.
+
 ¿Qué planeamos hacer en los próximos días?:
 
+Terminar la clase orden de trabajo.
+
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+Si, nos falto tiempo por cuestiones académicas de otras materias de la carrera.
 
-Revisión
-
+Revisión:
+* Se trabajo bien pero lento , no pudimos terminar con las issues propuestas para este sprint. Las vamos a continuar en el proximo.
 Retrospectiva:
+* Vamos a tener que dedicarle mas horas al proyecto. Algo positivo es que Reinaldo ya esta casi totalmente recuperado y vamos a poder retomar las actividades propuestas.
