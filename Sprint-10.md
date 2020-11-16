@@ -37,4 +37,33 @@ Se hicieron  modificaciones en las clases que se relacionan con la clase presupu
 **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 
 Un poco por cuestiones académicas de otras materias de la carrera.
+
+**#Reunión día Martes 10/11/2020**
+
+**¿Qué hicimos hasta el momento?:**
+
+Realizamos la clase Orden de trabajo. También estuvimos investigando en paralelo como realizar reportes con JasperStudio esto corresponde a la issue#18 que no esta contemplada en este sprint pero queremos adelantar un poco.
+
+**¿Qué planeamos hacer en los próximos días?:**
+
+Optimizar la vista de la clase Orden de trabajo.
+
+**¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+Por el momento no, ahora ya terminamos de cursar las demás materias vamos a tener mas disponibilidad horaria.
+
+**#Reunión día Martes 10/11/2020**
+
+**¿Qué hicimos hasta el momento?:**
+
+Realizamos la clase Orden de trabajo. También estuvimos investigando en paralelo como realizar reportes con JasperStudio esto corresponde a la issue#18 que no esta contemplada en este sprint pero queremos adelantar un poco.
+
+**¿Qué planeamos hacer en los próximos días?:**
+
+Optimizar la vista de la clase Orden de trabajo.
+
+**¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+Por el momento no, ahora ya terminamos de cursar las demás materias vamos a tener mas disponibilidad horaria.
+
  
