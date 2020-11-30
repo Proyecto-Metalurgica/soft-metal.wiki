@@ -29,22 +29,51 @@ Incorporar lo investigado al proyecto.
 
 **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 
-Por ahora no.
+Nos dimos cuenta que habían unas fallas en la clase presupuesto y nos vamos destinar tiempo de este sprint a resolverlo.
 
 **#Reunión día Jueves 19/11/2020**
 
 **¿Qué hicimos hasta el momento?: **
 
-Seguimos investigando pero aun no pudimos implementarlo en el proyecto. Estamos probando en el proyecto de pruebas.
+Seguimos investigando para realizar reportes, estamos probando en el proyecto de pruebas. En paralelo seguimos editando la clase presupuesto.
 
 **¿Qué planeamos hacer en los próximos días?:**
 
-Incorporar Apache Shiro.
+Esperamos solucionar este inconveniente con presupuesto que nos esta llevando mas tiempo del que pensábamos.
 
 **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 
-Por ahora no.
+Error en la clase, no funciona el listar.
 
+**#Reunión día Martes 24/11/2020**
+
+Decidimos dedicarnos de lleno a resolver los problemas de la clase presupuesto y orden de compra.
+
+**¿Qué hicimos hasta el momento?:** 
+
+Estamos trabajando juntos en la resolución de problemas de ambas clases.
+
+**¿Qué planeamos hacer en los próximos días?:**
+
+Terminar de resolver estos inconvenientes y dedicarnos al tema de reportes, que fue lo planteado para este sprint.
+
+**¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+Falta de horas de estudio por cuestiones personales y laborales de cada un@.
+
+**#Reunión día Jueves 26/11/2020**
+
+**¿Qué hicimos hasta el momento?: **
+
+Seguimos con mejoras hacia el proyecto. 
+
+**¿Qué planeamos hacer en los próximos días?:**
+
+Incorporar al menos un reporte al proyecto.
+
+**¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:*
+
+Por ahora no.
 
 
 Revisión: 
