@@ -76,8 +76,8 @@ Incorporar al menos un reporte al proyecto.
 Por ahora no.
 
 
-Revisión: 
+**Revisión:** No logramos resolver las issues planteadas en este sprint. Nos llevo bastante tiempo volver a instalar todo en la computadora de Reinaldo ya que tuvo que formatearla y cambiar el disco. Configuraciones de Java que estaban desde el año pasado.
 
-Retrospectiva:
+**Retrospectiva:** Pudimos concretar las reuniones planificadas pero debemos dedicar mas horas al proyecto. Nos sirvió mucho que este todo en el repo remoto para recuperar la información.
 
  
