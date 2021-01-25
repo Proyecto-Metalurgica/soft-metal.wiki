@@ -16,50 +16,56 @@ Martes 19/01/2021 de 19 a 21hs.
 * #30 Integración de Orden de Compra con Pago
 * #29 Búsqueda de Presupuesto por Nro.
 
-**#Reunión día Martes 17/11/2020**
+**#Reunión día Martes 12/01/2021**
 
 **¿Qué hicimos hasta el momento?:**
 
+Se agregaron validaciones de Cuit/Cuil, Nombre, Teléfono, Email. Se agrego secuencia incremental para nroCliente, se modifica layout de Cliente.
+Además se agrego baja lógica a Cliente (activo/inactivo)
 
 **¿Qué planeamos hacer en los próximos días?:**
 
-Incorporar lo investigado al proyecto.
+En Clientes:
+ 1. Listar de acuerdo a su estado.
+ 2. Búsqueda por cuit/cuil
 
-¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+En Presupuestos:
+ 1. Autoincrementar nro de presupuesto.
+ 2. Búsqueda por dicho nro.
+ 3. Actualizar estado de presupuesto.
+ 4. Actualizar precio de producto.
+
+**¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+Por ahora no.
 
 
-
-**#Reunión día Jueves 19/11/2020**
+**#Reunión día Martes 19/01/2021**
 
 **¿Qué hicimos hasta el momento?: **
 
+Se autoincremento nro de Presupuesto y Producto. Y se agregar dichas busquedas.
+
+Se elimina la funcionalidad de crear Presupuestos desde el menú, los presupuestos solo deben ser creados desde la clase Cliente.
+
+Se actualizo el precio en Producto.
+
+
 
 **¿Qué planeamos hacer en los próximos días?:**
 
-
-**¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
-
-
-**#Reunión día Martes 24/11/2020**
-
-
-
-**¿Qué hicimos hasta el momento?:**
-
-
-**¿Qué planeamos hacer en los próximos días?:**
+Incorporar Orden de Compra a Presupuesto.
+Integración de Orden de Compra con Pago.
+Realizar Fixture de productos y clientes para realizar pruebas.
 
 
 
 **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 
+Por ahora no.
 
 
+**Revisión:**  Resolvimos casi en su totalidad las issues planteadas en este Sprint.
 
-
-
-**Revisión: **
-
-**Retrospectiva:** Pudimos concretar las reuniones planificadas pero debemos dedicar mas horas al proyecto. Nos sirvió mucho que este todo en el repo remoto para recuperar la información.
+**Retrospectiva:** Pudimos concretar las reuniones planificadas en este Sprint coordinamos para realizar 1 Reunión a la semana pero nos comunicamos cotidianamente a través de Discord o WhatsApp para resolver dudas del momento. 
 
