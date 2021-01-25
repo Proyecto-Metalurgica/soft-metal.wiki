@@ -42,7 +42,7 @@ Por ahora no.
 
 **#Reunión día Martes 19/01/2021**
 
-**¿Qué hicimos hasta el momento?: **
+**¿Qué hicimos hasta el momento?:**
 
 Se autoincremento nro de Presupuesto y Producto. Y se agregar dichas busquedas.
 
