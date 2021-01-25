@@ -3,7 +3,7 @@ Inicio del sprint: Jueves 07/01/2021
 
 Fin del sprint: Viernes 22/01/2021
 
-Scrums diarios(2 veces a la semana):
+Scrums diarios(1 vez a la semana):
 
 Martes 12/01/2021 20hs a 21hs.
 
