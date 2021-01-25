@@ -13,3 +13,6 @@ Milestone (Sprint N° 13)
 En este Sprint se pretenden resolver las siguientes Issues:
 #24 Validar cuil/cuit
 #26 Crear presupuesto desde cliente.
+#30 Integración de Orden de Compra con Pago
+#29 Búsqueda de Presupuesto por Nro.
+
