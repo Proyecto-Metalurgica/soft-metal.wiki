@@ -1,7 +1,7 @@
 # # Reunión de planificación para el DÍA: Martes 05/01/2021
 Inicio del sprint: Jueves 07/01/2021
 
-Fin del sprint: Viernes 22/01/2020
+Fin del sprint: Viernes 22/01/2021
 
 Scrums diarios(2 veces a la semana):
 
