@@ -65,7 +65,7 @@ Realizar Fixture de productos y clientes para realizar pruebas.
 Por ahora no.
 
 
-**Revisión:**  Resolvimos casi en su totalidad las issues planteadas en este Sprint.
+**Revisión:**  Resolvimos casi en su totalidad las issues planteadas en este Sprint. Nos quedo pendiente terminar la integración de pagos a Orden de Compra.
 
 **Retrospectiva:** Pudimos concretar las reuniones planificadas en este Sprint coordinamos para realizar 1 Reunión a la semana pero nos comunicamos cotidianamente a través de Discord o WhatsApp para resolver dudas del momento. 
 
