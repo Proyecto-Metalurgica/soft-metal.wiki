@@ -24,18 +24,17 @@ Scrums diarios(2 veces a la semana):
 
 **¿Qué hicimos hasta el momento?:**
 
-
+Se creo el fixture de Producto.
+Se creo la orden de pago asociada al presupuesto.
 
 **¿Qué planeamos hacer en los próximos días?:**
 
-En Clientes:
-
-
-En Presupuestos:
+Integrar Orden de compra con Pago.
+Implementar los reportes de presupuesto de un cliente determinado.
 
 
 **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Por ahora no.
 
 
 
