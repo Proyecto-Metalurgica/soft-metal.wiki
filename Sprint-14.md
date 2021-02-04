@@ -18,6 +18,7 @@ Scrums diarios(2 veces a la semana):
 * #18 Incorporar Reportes.
 * #35 Reporte de presupuesto
 * #36 Fixture Producto
+* #34 Crear app Movil
 
 
 **#Reunión día Martes 26/01/2021**
@@ -45,7 +46,6 @@ Por ahora no.
 Estamos investigando el uso de Jasper report y pudimos avanzar en el reporte de clientes.
 
 
-
 **¿Qué planeamos hacer en los próximos días?:**
 
 Terminar con las ordenes de Pago.
@@ -60,11 +60,13 @@ Terminar con las ordenes de Pago.
 
 **¿Qué hicimos hasta el momento?:**
 
-
+Avanzamos con los reportes, se realizo el de clientes.
 
 **¿Qué planeamos hacer en los próximos días?:**
 
-
+-Implementar reporte de presupuestos. Incorporar la pestaña Reportes al menú.
+- Terminar de Ordenes de Pago y realizar mejorar estéticas.
+- Comenzar con la creación del proyecto para la app móvil.
 
 
 **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
