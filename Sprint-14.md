@@ -42,7 +42,39 @@ Por ahora no.
 
 **¿Qué hicimos hasta el momento?:**
 
+Estamos investigando el uso de Jasper report y pudimos avanzar en el reporte de clientes.
 
+
+
+**¿Qué planeamos hacer en los próximos días?:**
+
+Terminar con las ordenes de Pago.
+
+
+
+**¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+ Por ahora no.
+
+
+**#Reunión día Martes 02/02/2021**
+
+**¿Qué hicimos hasta el momento?:**
+
+
+
+**¿Qué planeamos hacer en los próximos días?:**
+
+
+
+
+**¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+Por ahora no.
+
+
+
+**#Reunión día Jueves 04/02/2021**
+
+**¿Qué hicimos hasta el momento?:**
 
 
 
@@ -55,6 +87,7 @@ Por ahora no.
 
 
 **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+ Por ahora no.
 
 
 
