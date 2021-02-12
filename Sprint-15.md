@@ -23,9 +23,12 @@ Scrums diarios(2 veces a la semana):
 
 ¿Qué hicimos hasta el momento?:
 
+Creamos el proyecto usando Ionic, estamos investigando el uso de la misma.
+
 
 ¿Qué planeamos hacer en los próximos días?:
 
+Seguir trabajando con la app móvil
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
  Por ahora no.
@@ -65,8 +68,8 @@ Scrums diarios(2 veces a la semana):
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
 
-Revisión:
+**Revisión:**
 
 
-Retrospectiva:
+**Retrospectiva:**
 
