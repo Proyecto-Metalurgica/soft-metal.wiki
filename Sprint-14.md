@@ -12,13 +12,12 @@ Scrums diarios(2 veces a la semana):
 # Milestone (Sprint N° 14)
 ## En este Sprint se pretenden resolver las siguientes Issues:
 
-* #16 Creación de Orden de Compra.
-* #30 Integración de Orden de Compra con Pago.
-* #31 Mejora visual general de aplicación.
-* #18 Incorporar Reportes.
-* #35 Reporte de presupuesto
+* #16 Creación de Orden de Compra
+* #30 Integración de Orden de Compra con Pago
+* #31 Mejora visual general de aplicación
+* #18 Incorporar Reportes
 * #36 Fixture Producto
-* #34 Crear app Movil
+* #34 Crear proyecto de app Movil
 
 
 **#Reunión día Martes 26/01/2021**
