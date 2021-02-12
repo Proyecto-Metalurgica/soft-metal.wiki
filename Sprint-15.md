@@ -5,21 +5,21 @@ Fin del sprint: Viernes 19/02/2021
 
 Scrums diarios(2 veces a la semana):
 
-PRIMER SEMANA: Martes 09/02/2021 y Jueves 11/02/2021 20hs a 22hs.
+**PRIMER SEMANA:** Martes 09/02/2021 y Jueves 11/02/2021 20hs a 22hs.
 
-SEGUNDA SEMANA: Martes 16/02/2021 y Jueves 18/02/2021 de 20 a 22hs.
+**SEGUNDA SEMANA:** Martes 16/02/2021 y Jueves 18/02/2021 de 20 a 22hs.
 
-## Milestone (Sprint N° 14)
-En este Sprint se pretenden resolver las siguientes Issues:
+# Milestone (Sprint N° 15)
+## En este Sprint se pretenden resolver las siguientes Issues:
 
-#31 Mejora visual general de aplicación.
-#35 Reporte de presupuesto
-#34 Crear proyecto de app móvil
-#42 Conexión de la app móvil a base de datos sistema web 
-#37 Notificacion de creacion de usuario operador 
-#40 Cambiar estado de Orden de trabajo en la appMovil
+* #31 Mejora visual general de aplicación.
+* #35 Reporte de presupuesto
+* #34 Crear proyecto de app móvil
+* #42 Conexión de la app móvil a base de datos sistema web 
+* #37 Notificación de creación de usuario operador 
+* #40 Cambiar estado de Orden de trabajo en la appMovil
 
-#Reunión día Martes 08/02/2021
+**#Reunión día Martes 08/02/2021**
 
 ¿Qué hicimos hasta el momento?:
 
@@ -30,7 +30,7 @@ En este Sprint se pretenden resolver las siguientes Issues:
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
  Por ahora no.
 
-#Reunión día Jueves 11/02/2021
+**#Reunión día Jueves 11/02/2021**
 
 ¿Qué hicimos hasta el momento?:
 
@@ -41,7 +41,7 @@ En este Sprint se pretenden resolver las siguientes Issues:
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: Por ahora no.
 
-#Reunión día Martes 16/02/2021
+**#Reunión día Martes 16/02/2021**
 
 ¿Qué hicimos hasta el momento?:
 
@@ -53,7 +53,7 @@ En este Sprint se pretenden resolver las siguientes Issues:
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
 
-#Reunión día Jueves 18/02/2021
+**#Reunión día Jueves 18/02/2021**
 
 ¿Qué hicimos hasta el momento?:
 
