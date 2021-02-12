@@ -78,22 +78,21 @@ Por ahora no.
 
 **¿Qué hicimos hasta el momento?:**
 
-
-
-
+Se termino la clase Orden de Pago y además se agrego la clase orden de trabajo, que no estaba pensada en esta issue pero era necesaria para el funcionamiento del sistema.
 
 **¿Qué planeamos hacer en los próximos días?:**
 
-
-
+Comenzar el proyecto de ionic para la app móvil. Además ver de incorporar mas reportes.
+Mejorar la pagina inicial del sistema.
 
 
 **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
  Por ahora no.
 
-
-
-
 **Revisión:**  
 
+Pudimos resolver las issues propuestas para este Sprint. Nos queda pendiente seguir avanzando con la app móvil y mejoras estéticas del sistema.
+
 **Retrospectiva:** 
+
+ Pudimos concretar las reuniones planificadas en este Sprint pero tenemos que dedicarle mas horas al próximo sprint ya que se acerca la fecha de entrega de tesis.
