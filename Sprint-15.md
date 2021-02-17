@@ -50,13 +50,14 @@ Realizar mejoras visuales de la app móvil. Empezar el login.
 
 ¿Qué hicimos hasta el momento?:
 
-Se pueden visualizar las ordenes de trabajo de la app movil
+Visualizar las ordenes de trabajo desde  la app móvil. Comenzamos el login.
 
 ¿Qué planeamos hacer en los próximos días?:
 
-
+Terminar el login de app móvil. Que el usuario operario pueda cambiar el estado de orden de trabajo.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+Por ahora no.
 
 **#Reunión día Jueves 18/02/2021**
 
