@@ -23,7 +23,7 @@ Scrums diarios(2 veces a la semana):
 
 ¿Qué hicimos hasta el momento?:
 
-Creamos el proyecto usando Ionic, estamos investigando el uso de la misma.
+Creamos el proyecto usando Ionic, estamos investigando el uso del mismo.
 
 
 ¿Qué planeamos hacer en los próximos días?:
@@ -37,10 +37,12 @@ Seguir trabajando con la app móvil
 
 ¿Qué hicimos hasta el momento?:
 
+Creamos la conexión a la base de datos.
+Editamos las tabs del proyecto de ionic, la idea es mostrar los datos de las ordenes del trabajo para que el operario las pueda visualizar.
 
 ¿Qué planeamos hacer en los próximos días?:
 
-
+Realizar mejoras visuales de la app móvil. Empezar el login.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: Por ahora no.
 
@@ -48,7 +50,7 @@ Seguir trabajando con la app móvil
 
 ¿Qué hicimos hasta el momento?:
 
-
+Se pueden visualizar las ordenes de trabajo de la app movil
 
 ¿Qué planeamos hacer en los próximos días?:
 
