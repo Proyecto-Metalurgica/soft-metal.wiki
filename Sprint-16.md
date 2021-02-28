@@ -15,6 +15,7 @@ Scrums diarios(2 veces a la semana):
 * #37 Notificación de creación de usuario operador
 * #40 Cambiar estado de Orden de trabajo en la appMovil
 * #19 Administración de permisos de acceso al sistema
+* #35 Reporte de presupuesto
 
 
 
@@ -22,24 +23,30 @@ Scrums diarios(2 veces a la semana):
 
 ¿Qué hicimos hasta el momento?:
 
+Se agrego el reporte de presupuesto al sistema web.
 
 ¿Qué planeamos hacer en los próximos días?:
 
+En app movil--> Agregar función para cambiar estado de orden de trabajo.
+En sistema web--> Implementar Apache shiro para controlar el acceso al sistema.
 
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+Por ahora no.
 
 **#Reunión día Jueves 25/02/2021**
 
 ¿Qué hicimos hasta el momento?:
 
+Estamos trabajando sobre la función para cambiar el estado de orden trabajo.
 
 ¿Qué planeamos hacer en los próximos días?:
 
+Implementar la función para cambiar el estado de orden de trabajo desde la app móvil y que se vea reflejada en el sistema web.
 
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
-
+Por ahora no.
 
 **#Reunión día Martes 02/03/2021**
 
