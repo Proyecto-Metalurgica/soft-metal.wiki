@@ -63,16 +63,22 @@ Por ahora no.
 
 ¿Qué hicimos hasta el momento?:
 
-
+En appMovil --> Se agrego imagen de background en login, se centran los campos. Se cambia display de OT mostrando fecha de entrega. 
+Se agrega card en la pantalla de Detalle de OT.
 
 ¿Qué planeamos hacer en los próximos días?:
 
+Comenzar login de app móvil y botón para actualizar estado de orden de trabajo.
 
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+Solo 2 días que por cuestiones de trabajo de ambos impidió que le dediquemos mas tiempo.
 
 **Revisión:**
 
+No pudimos resolver las issues propuestas para este Sprint, por falta de tiempo. Nos falto realizar el reporte de presupuestos y el login de app móvil. Tenemos que seguir realizando mejoras estéticas en el sistema web y app móvil.
 
 **Retrospectiva:**
+
+Pudimos concretar las reuniones planificadas en este Sprint. Debemos dedicar muchas mas horas al próximo sprint e ir cerrando porque la semana del 15/03/2021 tenemos la presentación de tesis.
 
