@@ -12,7 +12,7 @@ Scrums diarios(2 veces a la semana):
 # Milestone (Sprint N° 16)
 ## En este Sprint se pretenden resolver las siguientes Issues:
 * #31 Mejora visual general de aplicación.
-* #37 Notificación de creación de usuario operador
+
 * #40 Cambiar estado de Orden de trabajo en la appMovil
 * #19 Administración de permisos de acceso al sistema
 * #35 Reporte de presupuesto
@@ -28,6 +28,7 @@ Se agrego el reporte de presupuesto al sistema web.
 ¿Qué planeamos hacer en los próximos días?:
 
 En app movil--> Agregar función para cambiar estado de orden de trabajo.
+
 En sistema web--> Implementar Apache shiro para controlar el acceso al sistema.
 
 
@@ -52,20 +53,32 @@ Por ahora no.
 
 ¿Qué hicimos hasta el momento?:
 
+Se implemento función para poder actualizar el estado de una  orden de trabajo desde la appMovil.
+
+Se agrego reporte para listar todos los presupuestos activos.
+
+Se realizaron mejoras visuales en la aplicación web.
 
 ¿Qué planeamos hacer en los próximos días?:
 
+Implementar Apache shiro para controlar el acceso al sistema web.
 
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas? 
+Por ahora no.
 
 **#Reunión día Jueves 04/03/2021**
 
 ¿Qué hicimos hasta el momento?:
 
+Pudimos dejar funcional el login del sistema web a través de la implementación de apache shiro.
+
 ¿Qué planeamos hacer en los próximos días?:
 
+Configurar de manera correcta los usuarios y roles del sistema web de acuerdo a las tareas necesarias. 
+
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+No
 
 **Revisión:**
 
