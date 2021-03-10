@@ -11,9 +11,9 @@ Scrums diarios(2 veces a la semana):
 # Milestone (Sprint N° 17)
 ## En este Sprint se pretenden resolver las siguientes Issues:
 
-#31 Mejora visual general de aplicación.
-#Preparacion de la presentación del proyecto(Doc de presentación de google drive)
-# Actualizar el archivo readme del proyecto en GitHub
+* #31 Mejora visual general de aplicación.
+* #Preparacion de la presentación del proyecto(Doc de presentación de google drive)
+* #Actualizar el archivo readme del proyecto en GitHub
 
 
 
