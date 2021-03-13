@@ -8,7 +8,7 @@
 
 > Enfoque: Para la gestión de presupuestos, ordenes de pago y ordenes de trabajo para clientes de una metalúrgica, en el cual se pueden administrar:
 
-* Clientes (personas físicas y jurídicas)
+* Clientes 
 * Presupuestos
 * Productos
 * Ordenes de Trabajo
