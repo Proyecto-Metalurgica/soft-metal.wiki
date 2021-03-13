@@ -6,11 +6,11 @@
 * El proyecto de aplicación móvil implementa el lenguaje JavaScript a través del framework IONIC. IDE utilizada, Visual Studio Code
 
 
-## Enfoque: Para la gestión de presupuestos, ordenes de pago y ordenes de trabajo para clientes de una metalúrgica, en el cual se pueden administrar:
+> Enfoque: Para la gestión de presupuestos, ordenes de pago y ordenes de trabajo para clientes de una metalúrgica, en el cual se pueden administrar:
 
-Clientes (personas físicas y jurídicas)
-Presupuestos
-Productos
-Ordenes de Trabajo
-Ordenes de Pago
+* Clientes (personas físicas y jurídicas)
+* Presupuestos
+* Productos
+* Ordenes de Trabajo
+* Ordenes de Pago
 
