@@ -3,7 +3,7 @@
 * El proyecto del sistema web está basado en el modelo Domain Driven Design y su implementación es en Java utilizando el framework Apache ISIS.
   IDE utilizada, IntelliJ Idea.
 
-* El proyecto de aplicación móvil implementa el lenguaje JavaScript a través del framework IONIC. IDE utilizada, Visual Studio Code
+* El proyecto de aplicación móvil implementa el lenguaje TypeScript a través del framework IONIC. IDE utilizada, Visual Studio Code
 
 
 > Enfoque: Para la gestión de presupuestos, ordenes de pago y ordenes de trabajo para clientes de una metalúrgica, en el cual se pueden administrar:
