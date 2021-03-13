@@ -1,1 +1,16 @@
-Welcome to the soft-metal wiki!
+# **Este proyecto se inició en Marzo del año 2020 en la ciudad de Neuquén, provincia de Argentina. Es un proyecto académico que se realiza para la materia Practica Profesional II, dictada en el Instituto de Formación y Educación Superior (IFES).**
+
+* El proyecto del sistema web está basado en el modelo Domain Driven Design y su implementación es en Java utilizando el framework Apache ISIS.
+  IDE utilizada, IntelliJ Idea.
+
+* El proyecto de aplicación móvil implementa el lenguaje JavaScript a través del framework IONIC. IDE utilizada, Visual Studio Code
+
+
+## Enfoque: Para la gestión de presupuestos, ordenes de pago y ordenes de trabajo para clientes de una metalúrgica, en el cual se pueden administrar:
+
+Clientes (personas físicas y jurídicas)
+Presupuestos
+Productos
+Ordenes de Trabajo
+Ordenes de Pago
+
