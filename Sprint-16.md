@@ -82,4 +82,8 @@ No
 
 **Revisión:**
 
+Satisfech@s ya que pudimos realizar las issues planteadas para este Sprint.
+
 **Retrospectiva:**
+
+Pudimos concretar las reuniones planificadas en este Sprint. Debemos ir haciendo un cierre ya que el día jueves 18/03/2021 tenemos la presentación final del proyecto.
