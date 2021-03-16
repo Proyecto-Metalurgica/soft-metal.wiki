@@ -13,7 +13,7 @@ Scrums diarios(2 veces a la semana):
 
 * #31 Mejora visual general de aplicación.
 * #Preparacion de la presentación del proyecto(Doc de presentación de google drive)
-* #Actualizar el archivo readme del proyecto en GitHub
+* #61 Hosting del sistema
 
 
 
