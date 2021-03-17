@@ -1,4 +1,4 @@
-![icono](https://ibb.co/ryTYJG8)
+
 **Este proyecto se inició en Marzo del año 2020 en la ciudad de Neuquén, provincia de Argentina. Es un proyecto académico que se realiza para la materia Practica Profesional II, dictada en el Instituto de Formación y Educación Superior (IFES).**
 
 * El proyecto del sistema web está basado en el modelo Domain Driven Design y su implementación es en Java utilizando el framework Apache ISIS.
