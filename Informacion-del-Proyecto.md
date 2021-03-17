@@ -18,6 +18,6 @@
 # **Links de los Proyectos OTyP**
 [Aplicación Web](https://heroku-otyp.herokuapp.com/wicket/signin)
 
-[Aplicación Movil](https://ionic-otyp.web.app/)
+[Aplicación Móvil (para acceder desde navegador)](https://ionic-otyp.web.app/)
 
 [APK](https://drive.google.com/drive/folders/1KcaFNhbdMjGhaHhpA51Sc9bABsKkXPiZ?usp=sharing)
