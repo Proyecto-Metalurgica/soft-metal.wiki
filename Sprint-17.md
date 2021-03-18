@@ -16,31 +16,29 @@ Scrums diarios(2 veces a la semana):
 * #61 Hosting del sistema
 
 
-#Reunión día Martes 02/03/2021
+#Reunión día Martes 09/03/2021
 
 ¿Qué hicimos hasta el momento?:
 
-Se implemento función para poder actualizar el estado de una orden de trabajo desde la appMovil.
+Se realizaron mejoras visuales en la aplicación web y movil.
 
-Se agrego reporte para listar todos los presupuestos activos.
-
-Se realizaron mejoras visuales en la aplicación web.
+Se trabajo en hostear el sistema web en la plataforma de Heroku y la version movil en Firebase.
 
 ¿Qué planeamos hacer en los próximos días?:
 
-Implementar Apache shiro para controlar el acceso al sistema web.
+Dejar funcional las aplicaciones hosteadas.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas? Por ahora no.
 
-#Reunión día Jueves 04/03/2021
+#Reunión día Jueves 11/03/2021
 
 ¿Qué hicimos hasta el momento?:
 
-Pudimos dejar funcional el login del sistema web a través de la implementación de apache shiro.
+Se implementa el hosting de la aplicacion web, la version movil web, y la creacion del APK para moviles.
 
 ¿Qué planeamos hacer en los próximos días?:
 
-Configurar de manera correcta los usuarios y roles del sistema web de acuerdo a las tareas necesarias.
+Terminar la presentación del trabajo final
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas? No
 
