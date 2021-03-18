@@ -15,45 +15,43 @@ Issue [#1](../issues/1)
 
 #Reunión día Martes 09/06/2020
  ¿Que hicimos hasta el momento?:
- Por ahora no pudimos avanzar con lo propuesto en este sprint. Estuvimos ambos con parciales y recuperatorios de otras materias.
+ Estamos organizando la informacion y viendo guias para poder conectar la base de datos al proyecto.
 
 ¿Que planeamos hacer en los próximos días?: 
-Organizarnos para poder terminar el sprint el día 11/07/2020
+Hacer la conexión a la base de datos postgres.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
 Falta de tiempo por motivos laborales y académicos.
 
 #Reunión día Jueves 11/06/2020
  ¿Que hicimos hasta el momento?: 
-Nada, Reinaldo tuvo recuperatorio de Redes. Carolina rendía recuperatorio el día lunes de Programacion web1
+Seguimos con la conexión a la base de datos
 
 ¿Que planeamos hacer en los próximos días?:
- Esperar a la próxima reunión y organizarnos.
+ Finalmente hacer la conexión y poder seguir avanzando.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
+Por ahora no
 
 
 #Reunión día Martes 16/06/2020
 
-#Reunión día Viernes 10/07/2020 Decidimos tomarnos un receso hasta el jueves 16/07/2020.
-
-#Reunión día Jueves 16/07/2020 ¿Que hicimos hasta el momento?:
-
+¿Que hicimos hasta el momento?:
+ Pudimos dejar funcionando la base de datos con pgAdmin
 
 
 ¿Que planeamos hacer en los próximos días?:
+Que nos funcione en las computadoras.
+
+¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
+Por ahora no.
 
 
-¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: Por ahora no.
 
-#Reunión día Sabado 18/07/2020 ¿Que hicimos hasta el momento?: 
-
-¿Que planeamos hacer en los próximos días?: 
+**Revisión **
+Tenemos que organizarnos bien para poder plantear el próximo sprint.
 
 
-¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
-
-Revisión 
-
-Retrospectiva
+**Retrospectiva**
+Quedo funcional la base de datos con el gestor PgAdmin. Ahora a pensar las issues del proximo sprint.
 
