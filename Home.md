@@ -13,7 +13,7 @@
 * Presupuestos
 * Productos
 * Ordenes de Trabajo
-* Ordenes de Pago
+* Ordenes de Compra
 
 # **Links de los Proyectos OTyP**
 [Aplicación Web](https://heroku-otyp.herokuapp.com/wicket/signin)
