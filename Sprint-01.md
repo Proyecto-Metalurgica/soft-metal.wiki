@@ -39,21 +39,21 @@ Nada, Reinaldo tuvo recuperatorio de Redes. Carolina rendía recuperatorio el d�
 
 #Reunión día Jueves 16/07/2020 ¿Que hicimos hasta el momento?:
 
-Retomamos las actividades planteadas para este spring. Definimos que este Spring va a durar 3 semanas.
+
 
 ¿Que planeamos hacer en los próximos días?:
 
-Cambiar versión actual de apache Isis por 1.7 ya que se dificulto la búsqueda de información para la version que teniamos inicialmente. Terminar las Issue 10 Dar de alta, baja (borrado lógico), modificación, búsqueda de un cliente.
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: Por ahora no.
 
-#Reunión día Sabado 18/07/2020 ¿Que hicimos hasta el momento?: ABM cliente.
+#Reunión día Sabado 18/07/2020 ¿Que hicimos hasta el momento?: 
 
-¿Que planeamos hacer en los próximos días?: Terminar el Spring 2. Organizar mejor los horarios de los encuentros
+¿Que planeamos hacer en los próximos días?: 
+
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 
-Revisión Falta terminar el ABM de clientes. nos da un error.
+Revisión 
 
-Retrospectiva La issue#10 nos llevo mas tiempo del que planificamos. Vamos a terminarla en el próximo sprint.
+Retrospectiva
 
